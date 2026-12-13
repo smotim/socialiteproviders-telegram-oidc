@@ -1,5 +1,19 @@
 # Telegram OIDC
 
+> [!WARNING]
+> **This package is archived and no longer maintained.** Telegram is now a built-in provider of
+> [`socialiteproviders/openidconnect`](https://github.com/SocialiteProviders/OpenIDConnect)
+> (since 1.1.0). It is stricter (nonce, `at_hash`, `azp`, PKCE, key rotation) and maintained
+> with the other SocialiteProviders. Use it instead:
+>
+> ```bash
+> composer require socialiteproviders/openidconnect
+> ```
+>
+> Set `'provider' => 'telegram'` on a connection, see its
+> [README](https://github.com/SocialiteProviders/OpenIDConnect#telegram). The Socialite user is
+> the same: `getId()` is the numeric Telegram user id.
+
 ```bash
 composer require socialiteproviders/telegram-oidc
 ```
